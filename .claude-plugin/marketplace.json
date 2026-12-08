@@ -1,0 +1,27 @@
+{
+  "name": "bussola",
+  "description": "Bussola Method — keep repositories readable for AI coding agents with zero-dependency checks, scope guards, and compaction recovery.",
+  "owner": {
+    "name": "Psalmustrack"
+  },
+  "plugins": [
+    {
+      "name": "bussola",
+      "description": "Audit and organize messy repositories with short root indexes, module AGENTS.md cards, mechanical scope guards, and post-compaction recovery.",
+      "author": {
+        "name": "Psalmustrack"
+      },
+      "category": "development",
+      "source": "./",
+      "homepage": "https://github.com/Psalmustrack/bussola",
+      "license": "MIT",
+      "keywords": [
+        "agents-md",
+        "documentation",
+        "scope-guard",
+        "compaction",
+        "worktree"
+      ]
+    }
+  ]
+}

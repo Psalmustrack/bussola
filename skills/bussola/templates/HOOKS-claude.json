@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh -c 's=\"$CLAUDE_PROJECT_DIR/scripts/bussola/hook_scope.py\"; [ -f \"$s\" ] && exec python3 \"$s\"; echo \"BUSSOLA WARNING: missing $s — scope guard inactive\" >&2; exit 1'",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh -c 's=\"$CLAUDE_PROJECT_DIR/scripts/bussola/hook_compact.py\"; [ -f \"$s\" ] && exec python3 \"$s\"; echo \"BUSSOLA WARNING: missing $s — post-compact context not reloaded\" >&2; exit 1'",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

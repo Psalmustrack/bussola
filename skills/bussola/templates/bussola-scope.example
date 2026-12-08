@@ -1,0 +1,6 @@
+# One path prefix, file, or glob per line (NEVER comma-separated).
+# Created by the coordinator when opening a worktree; add `.bussola-scope` and `.bussola-checkpoint.md` to `.gitignore`.
+# Note: `.bussola-checkpoint.md` at the worktree root is always allowed automatically.
+
+app/module/
+tests/module/

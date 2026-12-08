@@ -1,0 +1,19 @@
+{
+  "name": "bussola",
+  "version": "1.0.0",
+  "description": "Zero-dependency documentation, scope-guard, and anti-compaction toolkit for AI coding agents.",
+  "author": {
+    "name": "Psalmustrack"
+  },
+  "repository": "https://github.com/Psalmustrack/bussola",
+  "license": "MIT",
+  "keywords": [
+    "agents-md",
+    "claude-code",
+    "documentation",
+    "scope-guard",
+    "compaction",
+    "ai-agents",
+    "worktree"
+  ]
+}
